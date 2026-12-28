@@ -31,6 +31,7 @@ The task covers eight problem families:
 ## Experiments
 
 Four experimental iterations were conducted to study the effect of training-data selection and modifications.
+In Experiment 1, the original base model achieved 36.90%, while the LoRA fine-tuned model achieved 54.10%. This represents an absolute improvement of 17.20 percentage points, or approximately 46.6% relative improvement over the baseline score.
 
 | Experiment | Development Accuracy |
 |---|---:|
