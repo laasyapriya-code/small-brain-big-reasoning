@@ -61,12 +61,40 @@ The final Experiment 4 dataset contained 50,000 examples from the original train
 | **Overall** | **77.70%** |
 
 ## Project Structure
-
 The repository contains the source code, notebook, and experiment documentation required to understand and reproduce the work.
 
 ## Execution
-
 The project was developed and executed in a Kaggle GPU environment. Refer to the source scripts and notebook for the training, inference, and evaluation workflow.
+
+## Requirements and Setup
+
+### Environment
+The project was developed using Python in a Kaggle GPU environment with two NVIDIA Tesla T4 GPUs.
+
+### Install dependencies
+```bash
+pip install -r requirements.txt
+```
+PyTorch installation should be compatible with the available GPU and CUDA environment.
+
+### Training
+The Experiment 4 training script is available at:
+`experiments/experiment_4/train_exp4.py`
+It uses the Qwen3-1.7B base model, the prepared Experiment 4 training dataset, and LoRA-based supervised fine-tuning.
+The training dataset and base model are not included in this repository. They must be made available in the execution environment before running training.
+
+### Inference and Evaluation
+The original starter-kit scripts are available in the `starter_kit/` directory:
+
+- `solve.py` – generates model predictions.
+- `evaluate.py` – evaluates predictions against labelled data.
+- `validate.py` – validates prediction files.
+The labelled development dataset and trained model weights are required to reproduce the reported evaluation.
+
+### Notebook
+
+The complete experimental workflow and recorded results are documented in:
+`notebooks/innovaithon final copy.ipynb`
 
 ## Limitations
 
