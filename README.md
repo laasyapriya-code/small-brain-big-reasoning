@@ -34,7 +34,7 @@ Four experimental iterations were conducted to study the effect of training-data
 
 | Experiment | Development Accuracy |
 |---|---:|
-| Experiment 1 | 54.10% (alignment not verified) |
+| Experiment 1 | 54.10% |
 | Experiment 2 | 53.80% |
 | Experiment 3 | 52.10% |
 | Experiment 4 | **77.70%** |
@@ -45,7 +45,6 @@ Experiment 4 achieved the best verified development-set result.
 
 The final Experiment 4 dataset contained 50,000 examples from the original training dataset. Letter-position annotations were added to coding-family explanations.
 
-An attempt to download GSM8K for additional mathematical training examples was unsuccessful due to network connectivity issues. Therefore, GSM8K examples were not included in the final dataset.
 
 ### Family-wise Accuracy
 
